@@ -1,0 +1,32 @@
+
+# Level Indicator
+
+*This model accepts additional fields of type unknown.*
+
+## Structure
+
+`LevelIndicator`
+
+## Fields
+
+| Name | Type | Tags | Description |
+|  --- | --- | --- | --- |
+| `code` | `string \| undefined` | Optional | The identifier code.<br><br>**Constraints**: *Maximum Length*: `3` |
+| `shortDescription` | `string \| undefined` | Optional | The short description of the code.<br><br>**Constraints**: *Maximum Length*: `15` |
+| `longDescription` | `string \| undefined` | Optional | The long description of the code.<br><br>**Constraints**: *Maximum Length*: `255` |
+| `additionalProperties` | `Record<string, unknown>` | Optional | - |
+
+## Example (as JSON)
+
+```json
+{
+  "code": "BD",
+  "longDescription": "long description",
+  "shortDescription": "shortDescription0",
+  "exampleAdditionalProperty": {
+    "key1": "val1",
+    "key2": "val2"
+  }
+}
+```
+
