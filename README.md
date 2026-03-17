@@ -10,31 +10,31 @@ API used to search and retrieve settled transactions. This API is used to search
 Run the following command from your project directory to install the package from npm:
 
 ```bash
-npm install wp-sdk@1.0.0
+npm install wp-apimatic-sdk@1.0.1
 ```
 
-For additional package details, see the [Npm page for the wp-sdk@1.0.0 npm](https://www.npmjs.com/package/wp-sdk/v/1.0.0).
+For additional package details, see the [Npm page for the wp-apimatic-sdk@1.0.1 npm](https://www.npmjs.com/package/wp-apimatic-sdk/v/1.0.1).
 
 ## Initialize the API Client
 
-**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/client.md)
+**_Note:_** Documentation for the client can be found [here.](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/client.md)
 
 The following parameters are configurable for the API Client:
 
 | Parameter | Type | Description |
 |  --- | --- | --- |
 | timeout | `number` | Timeout for API calls.<br>*Default*: `0` |
-| httpClientOptions | [`Partial<HttpClientOptions>`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/http-client-options.md) | Stable configurable http client options. |
+| httpClientOptions | [`Partial<HttpClientOptions>`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/http-client-options.md) | Stable configurable http client options. |
 | unstableHttpClientOptions | `any` | Unstable configurable http client options. |
-| logging | [`PartialLoggingOptions`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/partial-logging-options.md) | Logging Configuration to enable logging |
-| customHeaderAuthenticationCredentials | [`CustomHeaderAuthenticationCredentials`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/auth/custom-header-signature.md) | The credential object for customHeaderAuthentication |
+| logging | [`PartialLoggingOptions`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/partial-logging-options.md) | Logging Configuration to enable logging |
+| customHeaderAuthenticationCredentials | [`CustomHeaderAuthenticationCredentials`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/auth/custom-header-signature.md) | The credential object for customHeaderAuthentication |
 
 The API client can be initialized as follows:
 
 ### Code-Based Client Initialization
 
 ```ts
-import { Client, LogLevel } from 'wp-sdk';
+import { Client, LogLevel } from 'wp-apimatic-sdk';
 
 const client = new Client({
   customHeaderAuthenticationCredentials: {
@@ -58,7 +58,7 @@ const client = new Client({
 ```ts
 import * as path from 'path';
 import * as fs from 'fs';
-import { Client } from 'wp-sdk';
+import { Client } from 'wp-apimatic-sdk';
 
 // Provide absolute path for the configuration file
 const absolutePath = path.resolve('./config.json');
@@ -70,7 +70,7 @@ const fileContent = fs.readFileSync(absolutePath, 'utf-8');
 const client = Client.fromJsonConfig(fileContent);
 ```
 
-See the [Configuration-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/configuration-based-client-initialization.md) section for details.
+See the [Configuration-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/configuration-based-client-initialization.md) section for details.
 
 ### Environment-Based Client Initialization
 
@@ -78,7 +78,7 @@ See the [Configuration-Based Client Initialization](https://www.github.com/sdks-
 import * as dotenv from 'dotenv';
 import * as path from 'path';
 import * as fs from 'fs';
-import { Client } from 'wp-sdk';
+import { Client } from 'wp-apimatic-sdk';
 
 // Optional - Provide absolute path for the .env file
 const absolutePath = path.resolve('./.env');
@@ -92,43 +92,43 @@ if (fs.existsSync(absolutePath)) {
 const client = Client.fromEnvironment(process.env);
 ```
 
-See the [Environment-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/environment-based-client-initialization.md) section for details.
+See the [Environment-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/environment-based-client-initialization.md) section for details.
 
 ## Authorization
 
 This API uses the following authentication schemes.
 
-* [`api_key (Custom Header Signature)`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/auth/custom-header-signature.md)
+* [`api_key (Custom Header Signature)`](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/auth/custom-header-signature.md)
 
 ## List of APIs
 
-* [Settlement Errors](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/settlement-errors.md)
-* [Settlement Daily Totals](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/settlement-daily-totals.md)
-* [Settlement Batches](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/settlement-batches.md)
-* [Transaction Type](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/transaction-type.md)
-* [Transaction Status](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/transaction-status.md)
-* [Settlements](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/controllers/settlements.md)
+* [Settlement Errors](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/settlement-errors.md)
+* [Settlement Daily Totals](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/settlement-daily-totals.md)
+* [Settlement Batches](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/settlement-batches.md)
+* [Transaction Type](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/transaction-type.md)
+* [Transaction Status](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/transaction-status.md)
+* [Settlements](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/controllers/settlements.md)
 
 ## SDK Infrastructure
 
 ### Configuration
 
-* [HttpClientOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/http-client-options.md)
-* [RetryConfiguration](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/retry-configuration.md)
-* [ProxySettings](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/proxy-settings.md)
-* [Configuration-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/configuration-based-client-initialization.md)
-* [Environment-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/environment-based-client-initialization.md)
-* [PartialLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/partial-logging-options.md)
-* [PartialRequestLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/partial-request-logging-options.md)
-* [PartialResponseLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/partial-response-logging-options.md)
-* [LoggerInterface](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/logger-interface.md)
+* [HttpClientOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/http-client-options.md)
+* [RetryConfiguration](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/retry-configuration.md)
+* [ProxySettings](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/proxy-settings.md)
+* [Configuration-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/configuration-based-client-initialization.md)
+* [Environment-Based Client Initialization](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/environment-based-client-initialization.md)
+* [PartialLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/partial-logging-options.md)
+* [PartialRequestLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/partial-request-logging-options.md)
+* [PartialResponseLoggingOptions](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/partial-response-logging-options.md)
+* [LoggerInterface](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/logger-interface.md)
 
 ### HTTP
 
-* [HttpRequest](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/http-request.md)
+* [HttpRequest](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/http-request.md)
 
 ### Utilities
 
-* [ApiResponse](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/api-response.md)
-* [ApiError](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.0/doc/api-error.md)
+* [ApiResponse](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/api-response.md)
+* [ApiError](https://www.github.com/sdks-io/wp-js-sdk/tree/1.0.1/doc/api-error.md)
 
