@@ -22,7 +22,7 @@ Documentation for accessing and setting credentials for api_key.
 You must provide credentials in the client as shown in the following code snippet.
 
 ```ts
-import { Client } from 'wp-apimatic-sdk';
+import { Client } from 'wp-apimatic';
 
 const client = new Client({
   customHeaderAuthenticationCredentials: {
